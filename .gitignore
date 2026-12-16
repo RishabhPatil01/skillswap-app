@@ -1,0 +1,17 @@
+﻿node_modules/
+frontend/dist/
+backend/target/
+*.class
+.env
+.env.*
+!.env.example
+*.local
+uploads/
+backend/uploads/
+*.log
+logs/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

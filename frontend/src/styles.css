@@ -1,0 +1,23 @@
+:root{--bg:#050816;--panel:rgba(20,24,54,.72);--text:#eef1ff;--muted:#9aa3c7;--accent:#8b5cf6}
+html[data-theme=light]{--bg:#eef1ff;--panel:rgba(255,255,255,.85);--text:#141833;--muted:#4a5178}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(1000px 600px at 70% -10%,#2a1a5e,transparent),radial-gradient(800px 500px at 0% 110%,#063b4d,transparent),var(--bg);color:var(--text);min-height:100vh}
+main{max-width:1100px;margin:0 auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:800}.logo span,.auth h1 span{color:#06b6d4}
+button{background:linear-gradient(90deg,#8b5cf6,#06b6d4);color:#fff;border:0;border-radius:10px;padding:9px 16px;margin:4px;cursor:pointer;font-weight:600}
+button.ghost{background:transparent;border:1px solid #445;color:var(--text)}
+input{display:block;width:100%;max-width:420px;margin:8px 0;padding:11px;border-radius:10px;border:1px solid #3a4170;background:var(--panel);color:var(--text)}
+.auth{max-width:440px;margin:8vh auto}.auth h1{font-size:52px;margin:0}.tag{color:var(--muted);letter-spacing:2px}
+.err{color:#fb7185}.ok{color:#34d399}.hint{color:var(--muted);font-size:13px}
+.holo-wrap{height:80vh;min-height:560px;position:relative}
+.holo-window{width:560px;height:375px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;text-align:left;
+ background:rgba(10,14,38,.78);backdrop-filter:blur(8px);border:1.5px solid;border-radius:18px;padding:22px;color:#eef1ff}
+.holo-title{font-size:40px;font-weight:800}.holo-preview{font-size:19px;color:#c6cdf2;line-height:1.45}
+.holo-open{font-size:13px;color:#fff;opacity:.85}
+.holo-fallback{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:10px}
+.holo-fallback button{background:var(--panel);border:1.5px solid;color:var(--text)}
+.panel{background:var(--panel);border:1px solid #333a6e;border-radius:20px;padding:24px;backdrop-filter:blur(10px)}
+.card{border:1px solid #333a6e;border-radius:14px;padding:14px;margin:10px 0;background:rgba(255,255,255,.03)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:640px){.holo-wrap{height:60vh}.holo-window{width:240px;height:170px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

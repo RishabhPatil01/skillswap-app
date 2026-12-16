@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/skillswap}
+    username: ${DB_USER:skillswap}
+    password: ${DB_PASSWORD:skillswap_dev_only}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  flyway:
+    enabled: true
+server:
+  port: ${PORT:8080}
+skillswap:
+  college-name: ${COLLEGE_NAME:Jain College of Engineering, Belagavi}
+  credit-reward: ${CREDIT_REWARD:10}
+  jwt-secret: ${JWT_SECRET:dev-only-change-me-at-least-32-characters-long-secret}
+  mail-mode: ${MAIL_MODE:dev-log}
+  seed-dev-accounts: ${SEED_DEV_ACCOUNTS:false}
+  admin-email: ${ADMIN_EMAIL:}
+  admin-password: ${ADMIN_PASSWORD:}
